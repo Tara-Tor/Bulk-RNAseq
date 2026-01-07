@@ -1,0 +1,27 @@
+---
+title: "Project_2_DE"
+output: html_document
+date: "2025-10-26"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Quality of Reads
+
+Looking at the MultiQC readout, overall, the quality of the sequencing reads is excellent. The goal of this study was to study the role of the gene TYK2 in the development of human beta-cells in the pancreas. The first three figures in the report show us that the alignment percentage of the reads is exceptionally high at around 97% with an acceptable amount for a well documented genome being around 60-70%. But it makes sense as the human genome is well mapped. We can also see the GC content is also normal for humans, around 48%, and that the depth of reads is very high around 100 million. A concerning feature we see in this 1st, 4th, and 10th figure is that the amount of duplication among the reads is very high. These could perhaps be explained by the extreme depth of reads for this experiment. At large depths resampling of the same fragments occurs and will increase the number of duplicates found. The 5th and 6th figure shows us that the FRED scores mean quality scores are good. There is the normal dip in the scores near the beginning of the reads but they are acceptable. The 7th figure shows us a bias in nucleotides towards the beginning of our reads, which is normal when using random hexomere primers. The 8th figure shows us that the GC content is normal distributed as expected. The 9th figure shows us that per base N content is near 0% throughout the reads which means that the sequencing was high quality and that the sequencer made rarely had trouble in making a base call. The 11th figure shows us that there was some over-representation of certain sequences which can be a marker of contamination in the samples. Although the percentage is low enough that is not a concern and can be disregarded. In figure 12 we also do not see adapter contamination which means we can allign our reads without trimming. Overall the multiQC report shows us that the experiment was successful and that we can trust the data we have gathered from it and feel comfortable moving forward with it. Any concerns we noticed in the report we can take not of but are fully explained by the context of the experiment.
+
+```{r cars}
+summary(cars)
+```
+
+## Including Plots
+
+You can also embed plots, for example:
+
+```{r pressure, echo=FALSE}
+plot(pressure)
+```
+
+Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
